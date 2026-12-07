@@ -11,9 +11,10 @@
 | [`plan/`](plan/) | Планы по периодам. Текущий: [план на 4 недели, 8 декабря – 3 января](plan/2026-12-plan-4-weeks.md) |
 | [`finance/`](finance/) | [Финмодель](finance/model.md) (CAC, маржа, LTV по рынкам) и [бюджет](finance/budget.md) |
 | [`team/`](team/) | [Роли, загрузка и ритм работы](team/roles.md), [варианты условий для Кристофера](team/christopher-offer.md) |
-| [`tasks/`](tasks/) | [Задачи Claude](tasks/claude.md), [задачи команды по неделям](tasks/team.md), [решения за Максимом](tasks/decisions.md) |
+| [`tasks/`](tasks/) | [Задачи Claude](tasks/claude.md), [задачи команды по неделям](tasks/team.md), [решения за Максимом](tasks/decisions.md), [задачи из чата](tasks/items/) |
 | [`notes/`](notes/) | Заметки и открытые вопросы, например [дубайская компания и платежи](notes/dubai-company.md) |
-| [`reports/`](reports/) | Еженедельные отчёты по понедельникам: `YYYY-MM-DD-weekly.md` |
+| [`reports/`](reports/) | Еженедельные отчёты по понедельникам: `YYYY-MM-DD-weekly.md`; [сводки чата](reports/chat/) |
+| [`bot/`](bot/) | [Telegram-бот Cantamía](bot/README.md): Claude в командном чате, сводки и задачи |
 | [`scripts/analytics/`](scripts/analytics/) | Скрипты выгрузки и расчёта метрик (воронка, CAC, LTV) |
 | [`sources/`](sources/) | Выгрузки и снапшоты данных (без персональных данных пользователей) |
 
