@@ -1,0 +1,424 @@
+# Карточки конкурентов Cantamía по 20 параметрам (см. parameters.md).
+# null = не проверено; как проверить — в how_to_check.
+# Курс для $: ~18 MXN, ~0.93 EUR за $1.
+# Обновлять checked_at при каждой перепроверке; старые значения переносить в history.
+
+meta:
+  updated_at: 2026-12-07
+  our_reference:
+    id: cantamia
+    price_entry: {mx: "149 MXN (~$8.3)", es: "4 EUR (~$4.3)"}
+    packs: {mx: "249 MXN за 5, 449 MXN за 15", es: "12 EUR за 5, 29 EUR за 15"}
+    preview_before_pay: "да: до 2 вариантов как demo preview до unlock (singdia-pro docs/domains/songs, F-040)"
+    deliverables: "MP3 + экспорт видео 9:16"
+    payments: {mx: "Stripe: карта, OXXO (риск: Stripe на ОАЭ), адаптер Mercado Pago есть в коде", es: "Stripe: карта, Bizum"}
+    tech: "Suno V6 через Kie"
+
+competitors:
+
+# ---------- Мексика / ЛатАм / US-латинос: ИИ мгновенно ----------
+- id: cancionita
+  name: Cancionita
+  url: https://cancionita.com/cancion-personalizada-desde-estados-unidos/
+  segment: mx_diaspora_hybrid
+  checked_at: 2026-12-07
+  type: "гибрид: музыка ИИ («generación musical asistida»), текст пишет команда, человек выбирает лучшую версию"
+  markets: "US-латинос → семья в Мексике; Мексика"
+  price_entry: "29 USD / 500 MXN (~$28)"
+  packs_upsells: "Express 39 USD / 700 MXN (до 2 ч); Negocio 89 USD / 1500 MXN (коммерция, 2 правки)"
+  delivery: "2–6 ч, окно 7:00–22:00 по CDMX"
+  preview_before_pay: false
+  revisions_guarantee: "100% возврат при срыве срока; их ошибки правят бесплатно; иные правки = новая песня"
+  versions: 2
+  genres: "banda, norteño, mariachi, balada, pop"
+  occasions: "Navidad, Día de las Madres, cumpleaños, aniversario, mascotas, negocios"
+  deliverables: "страница прослушивания + MP3, пересылка ссылки в WhatsApp, гайд-шаблон"
+  funnel: "форма → оплата → история (имя «как дома», 2–3 воспоминания) → email"
+  payments: "PayPal (US); Mercado Pago: карта, OXXO, SPEI, Mercado Crédito (MX)"
+  order_channel: "сайт + поддержка WhatsApp 7–22"
+  social_proof: "«почти 2 000 песен», ссылка на Trustpilot"
+  traffic_channels: null
+  ads: null
+  positioning: "Песня для семьи в Мексике, заказанная из США"
+  tech: null
+  momentum: null
+  how_to_check: "Meta Ad Library по 'Cancionita' (US и MX); Trustpilot"
+
+- id: regalosquecantan
+  name: RegalosQueCantan
+  url: https://www.regalosquecantan.com/
+  segment: mx_diaspora_ai
+  checked_at: 2026-12-07
+  type: "ИИ мгновенно (по описанию «generada», про ИИ прямо не пишут)"
+  markets: "латиноамериканское сообщество, цены в USD (US-латинос)"
+  price_entry: "от 29.99 USD"
+  packs_upsells: "к Día de Muertos — фото в рамке с QR, проигрывающим песню"
+  delivery: "2–4 мин, весь процесс < 5 мин"
+  preview_before_pay: null
+  revisions_guarantee: null
+  versions: 2
+  genres: "20+: corridos tumbados, cumbia (варианты), banda sinaloense, norteño, mariachi, bachata, reggaeton, salsa, bolero, ranchera, vallenato, merengue, huapango, son jarocho"
+  occasions: "14: cumpleaños, madres, padre, aniversario, boda, XV, graduación, San Valentín, Navidad, declaración, despedida, agradecimiento, Reyes, Día de Muertos"
+  deliverables: "MP3, шаринг в WhatsApp, физическая рамка с QR"
+  funnel: "CTA → выбор жанра (/create/genre) → …"
+  payments: null
+  order_channel: "сайт (PWA)"
+  social_proof: "«miles de familias latinas», без цифр"
+  traffic_channels: "есть посадочные под поводы (/canciones/mariachi-dia-de-las-madres)"
+  ads: null
+  positioning: "Canciones personalizadas para la Comunidad Latina"
+  tech: null
+  momentum: null
+  how_to_check: "пройти воронку до чекаута; Meta Ad Library"
+
+- id: regalaunacancion_ai
+  name: Regala una Canción
+  url: https://www.regalaunacancion.ai/
+  segment: mx_instant_ai
+  checked_at: 2026-12-07
+  type: "ИИ мгновенно (домен .ai)"
+  markets: "es-MX"
+  price_entry: null
+  packs_upsells: null
+  delivery: "«lista en minutos»"
+  preview_before_pay: true
+  revisions_guarantee: null
+  versions: null
+  genres: null
+  occasions: null
+  deliverables: null
+  funnel: "«Primero la escucha, después la paga»"
+  payments: null
+  order_channel: "сайт (SPA, текст не отдаётся без JS)"
+  social_proof: null
+  traffic_channels: "на сайте стоит пиксель (рекламирует)"
+  ads: null
+  positioning: "Un regalo con su nombre y su historia. Primero la escucha, después la paga"
+  tech: null
+  momentum: null
+  how_to_check: "открыть в браузере с JS, пройти до чекаута; Meta Ad Library"
+
+- id: cancionpersonalizada_mx
+  name: cancionpersonalizada.mx
+  url: https://cancionpersonalizada.mx/
+  segment: mx_instant_ai
+  checked_at: 2026-12-07
+  type: "ИИ мгновенно (≈10 мин), про ИИ не пишут"
+  markets: "Мексика, MXN"
+  price_entry: "199 MXN (~$11)"
+  packs_upsells: "вторая интерпретация той же истории — отдельный unlock (цена не указана)"
+  delivery: "~10 мин, ссылка по email"
+  preview_before_pay: false
+  revisions_guarantee: "ручные правки не входят"
+  versions: 1
+  genres: "жанр, тон и голос на выбор"
+  occasions: "несколько поводов с примерами"
+  deliverables: "MP3 + страница песни с плеером, своя фотография обложки и посвящение бесплатно"
+  funnel: "история → жанр/тон/голос → оплата → email"
+  payments: "Stripe: карта, Apple Pay, Google Pay (OXXO не указан)"
+  order_channel: "сайт"
+  social_proof: "5 отзывов с польскими именами, повторяются"
+  traffic_channels: null
+  ads: null
+  positioning: "Sin suscripción. Pagas una sola vez"
+  tech: null
+  momentum: "гипотеза: шаблонный клон польского сервиса, запущенный на много стран"
+  how_to_check: "найти польский оригинал; Meta Ad Library"
+
+- id: trova_ia
+  name: Trova-IA
+  url: https://www.trova-ia.site/
+  segment: latam_instant_ai
+  checked_at: 2026-12-07
+  type: "ИИ"
+  markets: "МХ, AR, CO; диалекты: мексиканский, аргентинский, колумбийский, нейтральный"
+  price_entry: "9.99 USD"
+  packs_upsells: "3 песни 24.99 USD (самый популярный); Express +1.99 USD (1 ч вместо 4 ч)"
+  delivery: "до 4 ч, экспресс до 1 ч"
+  preview_before_pay: true
+  revisions_guarantee: "платишь, только если понравилось превью"
+  versions: 1
+  genres: "все"
+  occasions: "15+, включая quinceañeras, retiros, homenajes"
+  deliverables: "MP3 по email + плеер на платформе"
+  funnel: "квиз (повод, стиль, адресат) → превью → оплата"
+  payments: null
+  order_channel: "сайт"
+  social_proof: "500+ песен, 3 отзыва"
+  traffic_channels: null
+  ads: null
+  positioning: "Испанский с твоим диалектом"
+  tech: null
+  momentum: "маленький"
+  how_to_check: "Meta Ad Library"
+
+- id: liravoz
+  name: LiraVoz
+  url: https://liravoz.com/es/cancion-personalizada-con-ia/
+  segment: latam_instant_ai
+  checked_at: 2026-12-07
+  type: "ИИ мгновенно, открыто"
+  markets: "ЛатАм, вероятно Перу (Yape, Plin, huayno, vals criollo); интерфейс es/en/pt"
+  price_entry: "5.90 USD (зачёркнутая 15 USD, −61%)"
+  packs_upsells: null
+  delivery: "минуты"
+  preview_before_pay: true
+  revisions_guarantee: "«garantía de satisfacción 100%»; редактирование текста до генерации; перегенерация"
+  versions: 2
+  genres: "balada, cumbia, bachata, salsa, vals criollo, mariachi, bolero, pop latino, huayno"
+  occasions: "cumpleaños, boda, aniversario, madres, gender reveal"
+  deliverables: "MP3, шаринг в WhatsApp"
+  funnel: "создать → бесплатное превью → оплата за скачивание"
+  payments: "Yape, Plin, карта"
+  order_channel: "сайт"
+  social_proof: "3 отзыва"
+  traffic_channels: "SEO-лендинги"
+  ads: null
+  positioning: "Escucha gratis, paga si te encanta"
+  tech: null
+  momentum: null
+  how_to_check: "Meta Ad Library (PE, MX)"
+
+- id: cancionparati
+  name: Cancionparati
+  url: https://nl.trustpilot.com/review/cancionparati.es
+  segment: latam_ai_service
+  checked_at: 2026-12-07
+  type: "вероятно ИИ (отзыв: «sabiendo que es una IA»), с правками по запросу"
+  markets: "контакт US, клиенты MX, GT, CO, CL, AR, CR, DO, NI"
+  price_entry: null
+  packs_upsells: null
+  delivery: "отзывы: раньше обещанного, правка за 24 ч"
+  preview_before_pay: null
+  revisions_guarantee: "правки делают"
+  versions: null
+  genres: null
+  occasions: "пары, годовщины, семья"
+  deliverables: null
+  funnel: null
+  payments: "отзыв: проблемы с оплатой решали через WhatsApp"
+  order_channel: "сайт + WhatsApp"
+  social_proof: "Trustpilot 4.9, 160 отзывов, все за 17.10–02.12.2026, без приглашений"
+  traffic_channels: null
+  ads: null
+  positioning: null
+  tech: null
+  momentum: "САМЫЙ БЫСТРЫЙ РОСТ из найденных: 160 отзывов за ~7 недель по всей ЛатАм"
+  how_to_check: "открыть cancionparati.es в браузере (цены, воронка); Meta Ad Library — приоритет №1"
+
+# ---------- Мексика: люди / студии ----------
+- id: recuerdomusical
+  name: Recuerdo Musical
+  url: https://recuerdomusical.com/
+  segment: mx_human_budget
+  checked_at: 2026-12-07
+  type: "команда «compone, produce y graba» (про ИИ ни слова; цена говорит о ИИ-конвейере — гипотеза)"
+  markets: "Мексика"
+  price_entry: "99 MXN (~$5.5), 5–7 дней"
+  packs_upsells: "Express 149 MXN (48 ч); Urgente 199 MXN (24 ч, WAV, 2 правки)"
+  delivery: "24 ч – 7 дней (платим за скорость)"
+  preview_before_pay: false
+  revisions_guarantee: "1–2 правки, превью на согласование, возврат если не тронуло, 100% возврат до начала работ"
+  versions: 1
+  genres: "pop, balada, regional mexicano, cumbia, ranchera, rock, R&B, hip-hop"
+  occasions: "cumpleaños, bodas, aniversarios, XV, madres, padre, graduaciones, homenajes"
+  deliverables: "MP3 (WAV в Urgente) в WhatsApp/email"
+  funnel: "история в WhatsApp → оплата → превью → финал"
+  payments: "SPEI, OXXO по референсу, карта через Mercado Pago; предоплата"
+  order_channel: "WhatsApp, ответ за 1 ч"
+  social_proof: "«+50 canciones este mes», 3 отзыва (CDMX, GDL, MTY)"
+  traffic_channels: null
+  ads: null
+  positioning: "Canciones personalizadas desde $99 MXN"
+  tech: null
+  momentum: null
+  how_to_check: "Meta Ad Library"
+
+- id: ponchorecords
+  name: Poncho Custom Music
+  url: https://ponchorecords.com.mx/
+  segment: mx_human_budget
+  checked_at: 2026-12-07
+  type: "студия, «producción profesional» (ИИ не упомянут)"
+  markets: "Мексика"
+  price_entry: "200 MXN (~$11)"
+  packs_upsells: "Plus 299 MXN (WAV, мастеринг, 2 правки); обложка +80, текст PDF +50, инструментал +80 MXN"
+  delivery: "24–48 ч"
+  preview_before_pay: "бесплатные демо стилей"
+  revisions_guarantee: "1–2 правки, есть страница возвратов"
+  versions: "иногда 2"
+  genres: "corrido, reggaetón, balada, cumbia, hip hop, pop, metal, rock"
+  occasions: null
+  deliverables: "приватная ссылка, скачивание навсегда"
+  funnel: "форма → план → оплата → ссылка"
+  payments: "карта, перевод"
+  order_channel: "сайт"
+  social_proof: "«+40 canciones»"
+  traffic_channels: null
+  ads: null
+  positioning: "Tu canción personalizada"
+  tech: null
+  momentum: "маленький"
+  how_to_check: null
+
+- id: mariachi_serenata
+  name: Серенаты мариачи (офлайн-заменитель)
+  url: https://abcnoticias.mx/tendencia/2026/5/9/buscas-mariachis-para-el-dia-de-las-madres-estas-son-algunas-opciones-en-monterrey-281196.html
+  segment: mx_offline_substitute
+  checked_at: 2026-12-07
+  type: "живые музыканты"
+  markets: "Мексика"
+  price_entry: null
+  momentum: "пиковый спрос 10 мая (Día de las Madres)"
+  positioning: "традиция серенаты"
+  how_to_check: "собрать цены серенат CDMX/GDL/MTY к апрелю"
+
+# ---------- Испания ----------
+- id: musikeando
+  name: Musikeando
+  url: https://musikeando.es/
+  segment: es_instant_ai
+  checked_at: 2026-12-07
+  type: "ИИ, открыто (ИИ пишет текст, мелодию и продакшн)"
+  markets: "Испания, Бразилия (R$19,90), международный ($4.25)"
+  price_entry: "3.95 EUR"
+  packs_upsells: "2 песни 7.00 EUR, 3 песни 9.50 EUR (по 2 версии), «precios de primera compra»; Premium без цены; корпоративные заказы"
+  delivery: "15–30 мин (FAQ)"
+  preview_before_pay: "две версии на выбор + «vista previa gratis»"
+  revisions_guarantee: null
+  versions: 2
+  genres: "pop, balada, flamenco, latina, clásica; язык песни на выбор"
+  occasions: "Navidad, Nochevieja, Día del Padre, Madre, cumpleaños, bodas, aniversarios, niños, gender reveal"
+  deliverables: "MP3"
+  funnel: "форма (имя, моменты, черты, тон) → ИИ → скачать"
+  payments: null
+  order_channel: "сайт"
+  social_proof: "3 отзыва (Madrid, Barcelona, Sevilla/Valencia), цифр нет"
+  traffic_channels: "SEO-блог под каждый повод (Navidad 2026, Día del Padre «desde 3,95€»)"
+  ads: null
+  positioning: "Regalo original y emocional por menos de 4 €"
+  tech: null
+  momentum: "активно пишет сезонные статьи"
+  how_to_check: "Meta Ad Library ES; цена Premium в чекауте"
+
+- id: soundgift
+  name: SoundGift
+  url: https://www.soundgift.app/es/
+  segment: es_instant_ai
+  checked_at: 2026-12-07
+  type: "ИИ мгновенно"
+  markets: "Европа, EUR, многоязычный сайт"
+  price_entry: "«unos pocos euros», точно null"
+  packs_upsells: null
+  delivery: "2–10 мин, email"
+  preview_before_pay: "семплы по стилям, «prueba gratis»"
+  revisions_guarantee: null
+  versions: null
+  genres: "120 стилей, выбор эмоции и типа голоса"
+  occasions: "много, включая извинения, предложение руки, девичник"
+  deliverables: "MP3 по email"
+  funnel: "история → жанр, эмоция, голос → email"
+  payments: null
+  order_channel: "сайт"
+  social_proof: "3 отзыва; X, IG, FB, TikTok, YouTube, LinkedIn"
+  traffic_channels: "соцсети, SEO-лендинги по поводам"
+  ads: null
+  positioning: "Crear canción personalizada en 2 minutos"
+  tech: null
+  momentum: null
+  how_to_check: "чекаут для цены"
+
+- id: canciona
+  name: Canciona
+  url: https://ca.trustpilot.com/review/canciona.com
+  segment: es_human_premium
+  checked_at: 2026-12-07
+  type: "люди, «100% personalizadas», Мадрид"
+  markets: "Испания"
+  price_entry: "высокая по отзывам («not cheap»), точно null"
+  revisions_guarantee: "правки (темп и т.п.)"
+  social_proof: "Trustpilot 4.9, 1 579 отзывов; за последние 12 мес всего 13"
+  traffic_channels: "bodas.net (свадебный каталог)"
+  positioning: "La canción de vuestra historia"
+  momentum: "ЗАТУХАЕТ: пик отзывов 2021–2023, сейчас ~1 в месяц"
+  how_to_check: "сайт canciona.com — цены"
+
+# ---------- Глобальные ----------
+- id: songfinch
+  name: Songfinch
+  url: https://songfinch.com/
+  segment: global_human_leader
+  checked_at: 2026-12-07
+  type: "живые артисты + Songfinch Instant (склейка заранее записанных фрагментов, ИИ не упомянут)"
+  markets: "US, весь мир, USD"
+  price_entry: "Instant 29.99 USD; заказ у артиста — цену ставит артист"
+  packs_upsells: "срочность (≤3 дн), цифровой подарок, подарочные карты"
+  delivery: "7 дней стандарт; Instant мгновенно"
+  preview_before_pay: "Instant: слушай сколько угодно вариантов"
+  revisions_guarantee: "черновик текста до записи (кроме срочных)"
+  payments: "карты, PayPal, Cash App, Apple/Google Pay, Klarna (4 платежа), Afterpay, Affirm"
+  social_proof: "375 000+ песен, Trustpilot ~23 600 отзывов"
+  traffic_channels: "реферальные кредиты, email-акции, PR (The Weeknd, Rolling Stone)"
+  positioning: "#1 custom song platform"
+  momentum: "привлекали ~$17M (EDM.com); ушли в мгновенный формат — признак давления ИИ"
+  how_to_check: "Meta Ad Library US"
+
+- id: hosanna_song
+  name: Hosanna Song
+  url: https://www.hosannasong.com/blog/best-custom-song-services-2026
+  segment: global_ai_premium
+  checked_at: 2026-12-07
+  price_entry: "49 USD (тиры 49 / 69 / 99)"
+  packs_upsells: "две версии + PDF текста + страница-подарок; публикация на стримингах (99)"
+  preview_before_pay: "бесплатные 50 с своей песни, текст правится до оплаты"
+  revisions_guarantee: "7 дней: переписать или вернуть деньги"
+  positioning: "премиум + публикация на Spotify"
+  how_to_check: null
+
+- id: musiclovely
+  name: MusicLovely
+  url: null
+  segment: br_mass
+  checked_at: 2026-12-07
+  markets: "Бразилия"
+  price_entry: "R$47,90 (~$9)"
+  delivery: "6 ч после оплаты"
+  momentum: "крупный игрок BR по упоминаниям; эталон масштаба ЛатАм"
+  how_to_check: "сайт и Meta Ad Library BR: креативы — лучший источник идей для MX"
+
+- id: cantale
+  name: Cantale (закрыт)
+  url: https://cantale.app/blog/cuanto-cuesta-una-cancion-personalizada
+  segment: dead
+  checked_at: 2026-12-07
+  momentum: "ЗАКРЫЛСЯ: заказы не принимает, скачивание до 06.11.2026"
+  how_to_check: "узнать причину (юнит-экономика? ИИ-заменители?)"
+
+# ---------- Заменители (сделай сам) ----------
+- id: google_gemini_lyria
+  name: Google Gemini + Lyria 3
+  url: https://blog.google/innovation-and-ai/products/gemini-app/lyria-3/
+  segment: substitute_free
+  checked_at: 2026-12-07
+  type: "генерация музыки в приложении Gemini (с 18.02.2026); Lyria 3 Pro — треки до 3 мин (25.03.2026)"
+  markets: "глобально, вкл. МХ и ES"
+  price_entry: "бесплатно / в подписке Gemini"
+  occasions: "10.05.2026 Doodle на Día de la Madre в МХ и ЛатАм вёл прямо в Gemini делать песню маме"
+  positioning: "сделай сам за секунды"
+  momentum: "ГЛАВНЫЙ РИСК СПРОСА: Google сам продвигает «песню маме» на главной поиска"
+
+- id: suno_direct
+  name: Suno напрямую
+  url: https://suno.com/
+  segment: substitute_diy
+  checked_at: 2026-12-07
+  type: "DIY-генератор; v6 с 09.09.2026; 02.12.2026 — ремиксы 40+ рождественских классик с переписыванием текста"
+  price_entry: "Basic бесплатно (некоммерческое), Pro/Premier платно; лимит скачиваний с 03.09.2026"
+  momentum: "рост + суды (UMG и Sony 18.09.2026, GEMA выиграла в Мюнхене 31.07.2026, наследники Элвиса и Eminem 06.11.2026)"
+
+- id: marketplaces
+  name: Etsy / Fiverr / Hotmart / Wallapop
+  segment: marketplace_long_tail
+  checked_at: 2026-12-07
+  price_entry: "Etsy от ~50 EUR за людей; Hotmart-инфопродукты «Regala una canción»"
+  momentum: "длинный хвост фрилансеров, многие перепродают Suno"
