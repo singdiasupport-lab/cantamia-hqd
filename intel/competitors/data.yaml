@@ -422,3 +422,31 @@ competitors:
   checked_at: 2026-12-07
   price_entry: "Etsy от ~50 EUR за людей; Hotmart-инфопродукты «Regala una canción»"
   momentum: "длинный хвост фрилансеров, многие перепродают Suno"
+
+# ---------- Приложения: кавер своим голосом и лицом ----------
+- id: ai_music_comapps
+  name: "AI Music: Song & Voice Maker (Comapps LLC)"
+  url: https://apps.apple.com/us/app/6529535168
+  segment: app_voice_cover
+  checked_at: 2026-12-07
+  type: "iOS-приложение (Flutter), ИИ: генерация песен + кавер известной песни твоим голосом + видео с твоим лицом"
+  markets: "глобально; интерфейс en, es, fr, de, pt (+ sv, ru, cs, it, pl); реклама в Instagram Reels видна в RU-аккаунте Максима"
+  price_entry: "бесплатно + IAP: генерация песни 2.99 USD"
+  packs_upsells: "паки S 4.99 / M 14.99 / L 29.99 USD; подписка неделя 7.99–11.99 USD, год 24.99–49.99 USD"
+  delivery: "мгновенно"
+  preview_before_pay: null
+  revisions_guarantee: "нет (подписка с автопродлением, триал)"
+  versions: null
+  genres: "metal, pop, jazz, rap, classical, EDM, country, «subway noir»"
+  occasions: "«celebrate life's precious moments», Themed Songs"
+  deliverables: "трек + клип с лицом пользователя, мэшапы двух песен, шаринг"
+  funnel: "фото → выбор песни из библиотеки → запись голоса → ИИ-кавер с видео; пейвол подписки"
+  payments: "Apple IAP"
+  order_channel: "App Store (есть macOS и visionOS)"
+  social_proof: "App Store US 4.3, ~11K оценок; всего ~25K оценок (AppGoblin); в плашке рекламы у Максима — 4.3 и 43 отзыва (локальный стор)"
+  traffic_channels: "Meta (Instagram Reels, app install), атрибуция AppsFlyer; аналитика Firebase, Amplitude; «Invite a Friend»"
+  ads: "Reels с меткой AI GENERATED, ~1 500 лайков. Хук-текст «Do you want to sing any song with your voice and face? 🎤😱», первый кадр — шокированное лицо, затем ИИ-клип: девушка поёт в ч/б со свечами. Подпись «Express Your True Self. Authentic, personalized music and videos to celebrate life's precious moments». Озвучка: «Upload your photo. Choose a song. Record your voice. And AI Music will turn it into your own AI song»"
+  positioning: "Спой любую песню своим голосом и лицом"
+  tech: "voice cloning + face/lip-sync видео; модель не раскрыта"
+  momentum: "выпущено 2024-07-22, ~1.3M установок, ~61K MAU; установки ПАДАЮТ (~5K в месяц, AppGoblin). Оценка AppGoblin «<$10K/мес» сомнительна при такой подписке"
+  how_to_check: "Meta Ad Library по 'Comapps' (сколько креативов и как долго крутятся); AppGoblin раз в месяц"
