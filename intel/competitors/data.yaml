@@ -45,6 +45,8 @@ competitors:
   how_to_check: "Meta Ad Library по 'Cancionita' (US и MX); Trustpilot"
 
 - id: regalosquecantan
+  top_player: true
+  traffic: "Similarweb: ~41.2K визитов в окт. 2026, +81% м/м, Direct 31%"
   name: RegalosQueCantan
   url: https://www.regalosquecantan.com/
   segment: mx_diaspora_ai
@@ -180,6 +182,7 @@ competitors:
   how_to_check: "Meta Ad Library (PE, MX)"
 
 - id: cancionparati
+  top_player: true
   name: Cancionparati
   url: https://nl.trustpilot.com/review/cancionparati.es
   segment: latam_ai_service
@@ -298,7 +301,7 @@ competitors:
   ads: null
   positioning: "Regalo original y emocional por menos de 4 €"
   tech: null
-  momentum: "активно пишет сезонные статьи"
+  momentum: "активно пишет сезонные статьи, но трафика почти нет: Similarweb ~146 визитов в окт. 2026 (ES 69%, MX 31%)"
   how_to_check: "Meta Ad Library ES; цена Premium в чекауте"
 
 - id: soundgift
@@ -345,6 +348,8 @@ competitors:
 
 # ---------- Глобальные ----------
 - id: songfinch
+  top_player: true
+  traffic: "Similarweb: ~70.3K в окт. 2026, −30% м/м, US 32%, Organic 44%"
   name: Songfinch
   url: https://songfinch.com/
   segment: global_human_leader
@@ -365,10 +370,14 @@ competitors:
 
 - id: hosanna_song
   name: Hosanna Song
-  url: https://www.hosannasong.com/blog/best-custom-song-services-2026
+  url: https://www.hosannasong.com/
   segment: global_ai_premium
+  top_player: true
   checked_at: 2026-12-07
-  price_entry: "49 USD (тиры 49 / 69 / 99)"
+  traffic: "Similarweb: 237K за 3 мес, +81% м/м, BR 74%, Display 50% (окт. 2026)"
+  social_proof: "over 80,000 songs delivered, видео-реакции"
+  history: ["2026-12-07: в блоге цены 49/69/99 USD; на главной 39 / 49 (Double the Gift) / 89 USD (Spotify)"]
+  price_entry: "39 USD (тиры 39 / 49 / 89)"
   packs_upsells: "две версии + PDF текста + страница-подарок; публикация на стримингах (99)"
   preview_before_pay: "бесплатные 50 с своей песни, текст правится до оплаты"
   revisions_guarantee: "7 дней: переписать или вернуть деньги"
@@ -450,3 +459,35 @@ competitors:
   tech: "voice cloning + face/lip-sync видео; модель не раскрыта"
   momentum: "выпущено 2024-07-22, ~1.3M установок, ~61K MAU; установки ПАДАЮТ (~5K в месяц, AppGoblin). Оценка AppGoblin «<$10K/мес» сомнительна при такой подписке"
   how_to_check: "Meta Ad Library по 'Comapps' (сколько креативов и как долго крутятся); AppGoblin раз в месяц"
+
+# ---------- Топ рынка, добавлены 2026-12-07 ----------
+- id: giftsong_ai
+  name: GiftSong.ai
+  url: https://www.giftsong.ai/
+  segment: global_ai_mid
+  top_player: true
+  checked_at: 2026-12-07
+  type: "ИИ, бесплатный 60-с семпл, правки бесплатно"
+  markets: "US, UK; языки en, es, de, fr, pt, pt-BR"
+  price_entry: "от 34.99 USD"
+  packs_upsells: "видео-подарок +23.99, цифровой постер от 8.99, постер в рамке от 69.99, видео-книга от 79 USD"
+  preview_before_pay: "да, 60 с, «Only pay when you love it»"
+  social_proof: "Trusted by 30,000+ gift-givers; 9 фото реакций"
+  traffic: "Similarweb: 176.5K за 3 мес, 0% м/м, Paid Search 26%"
+  payments: "Stripe"
+  positioning: "Create a Song They'll Never Forget"
+
+- id: songoven
+  name: Songoven
+  url: https://songoven.com/
+  segment: global_ai_budget
+  top_player: true
+  checked_at: 2026-12-07
+  type: "ИИ, текст за минуты с безлимитной перегенерацией, 2 версии за 1 ч"
+  price_entry: "19.90 USD"
+  packs_upsells: "доп. версия 4.99 USD"
+  preview_before_pay: "«Hear your song before you pay»"
+  revisions_guarantee: "100% Money-Back Guarantee"
+  social_proof: "Trustpilot 4.9 (2 807), Google 4.7 (524)"
+  traffic: "Similarweb: 43.3K за 3 мес, +52% м/м, Direct 34%, Paid Social второй"
+  positioning: "Give Them a Song They'll Never Forget"
