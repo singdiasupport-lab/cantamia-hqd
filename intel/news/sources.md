@@ -1,0 +1,78 @@
+# Источники, которые я отслеживаю
+
+Приоритет: **A** — каждую неделю, **B** — раз в 2 недели или по поиску, **C** — по поводу.
+Как читаю: WebSearch/WebFetch по сайту за последние 7 дней + поисковые запросы ниже. Новые полезные источники дописываю сюда.
+
+## 1. Конкуренты (прямой мониторинг)
+
+| Что | Где | Приоритет | Что ищу |
+|---|---|---|---|
+| Сайты из `competitors/data.yaml` | url в карточке | A | Цены, паки, новые поводы, новые фичи |
+| Trustpilot конкурентов | trustpilot.com/review/<домен> | A | Число отзывов (темп = прокси продаж), жалобы |
+| Meta Ad Library | https://www.facebook.com/ads/library/ (MX, ES, US) | A, нужен браузер | Активные объявления, хуки, сколько дней крутится (долго = окупается) |
+| TikTok Creative Center | https://ads.tiktok.com/business/creativecenter/ | B, нужен браузер | Топ-объявления категории «подарки» |
+| Поиск Google | запросы ниже | A | Новые игроки, кто в рекламе |
+
+**Поисковые запросы (каждую неделю):** `canción personalizada IA`, `canción personalizada regalo México`, `canción personalizada para mamá`, `regalo canción personalizada España`, `canción personalizada desde Estados Unidos`, `custom song gift AI`, `música personalizada IA` (BR), + текущий повод (`canción para Reyes`, `canción San Valentín`).
+
+## 2. ИИ-музыка и музыкальная индустрия
+
+| Источник | URL | Приоритет | Зачем |
+|---|---|---|---|
+| Suno blog | https://suno.com/blog | A | Наш поставщик: модели, лимиты, условия |
+| Kie.ai (API-шлюз) | https://kie.ai | A | Цены и доступность моделей, через которые генерируем |
+| Music Business Worldwide | https://www.musicbusinessworldwide.com | A | Сделки лейблов, суды, ИИ |
+| Digital Music News | https://www.digitalmusicnews.com | A | Быстрые новости ИИ-музыки |
+| Music Ally | https://musically.com | B | Аналитика стартапов музыки |
+| Google blog (Lyria, Gemini) | https://blog.google | A | Заменитель №1 и возможный поставщик |
+| ElevenLabs blog | https://elevenlabs.io/blog | B | Запасной генератор музыки и голоса |
+| Udio blog | https://www.udio.com/blog | B | Лицензированная альтернатива |
+| Billboard (tech/business) | https://www.billboard.com/c/pro/ | B | Правила чартов, ИИ-лейблы |
+
+## 3. ИИ и технологии, которые могут помочь
+
+| Источник | URL | Приоритет | Зачем |
+|---|---|---|---|
+| TechCrunch AI | https://techcrunch.com/category/artificial-intelligence/ | B | Новые модели, запуски, инвестиции в нишу |
+| The Verge AI | https://www.theverge.com/ai-artificial-intelligence | B | Потребительские ИИ-фичи (заменители) |
+| Hugging Face (audio) | https://huggingface.co/models?pipeline_tag=text-to-audio | C | Открытые модели музыки и голоса |
+| Higgsfield / генераторы видео | — | C | Креативы и UGC-аватары дешевле |
+
+## 4. Маркетинг и e-commerce: Мексика и ЛатАм
+
+| Источник | URL | Приоритет | Зачем |
+|---|---|---|---|
+| Meta LatAm newsroom | https://about.fb.com/ltam/news/ | A | Новые форматы и инструменты рекламы, исследования сезонов |
+| Merca2.0 | https://www.merca20.com | B | Кейсы и тренды рекламы в МХ |
+| Marketing4eCommerce MX | https://marketing4ecommerce.mx | A | E-commerce МХ, Meta/WhatsApp, сезонность |
+| AMVO | https://www.amvo.org.mx | B | Исследования онлайн-продаж МХ, Hot Sale, Buen Fin |
+| Expansión (tecnología) | https://expansion.mx/tecnologia | B | Бизнес и регуляторика МХ |
+| Think with Google | https://www.thinkwithgoogle.com/intl/es-419/ | C | Поисковые тренды ЛатАм |
+| Google Trends | https://trends.google.com | A | Спрос на «canción personalizada» по МХ и ES, пики поводов |
+
+## 5. Маркетинг: Испания
+
+| Источник | URL | Приоритет | Зачем |
+|---|---|---|---|
+| Reason Why | https://www.reasonwhy.es | B | Реклама и бренды в Испании |
+| Marketing4eCommerce | https://marketing4ecommerce.net | B | E-commerce Испании |
+| PuroMarketing | https://www.puromarketing.com | C | Тренды соцсетей |
+| Xataka | https://www.xataka.com | C | Как массовый испанец видит ИИ |
+
+## 6. Платёжки и площадки
+
+| Источник | URL | Приоритет | Зачем |
+|---|---|---|---|
+| Stripe blog и changelog | https://stripe.com/blog | B | OXXO, Bizum, новые методы, правила для ОАЭ-аккаунтов |
+| Mercado Pago developers | https://www.mercadopago.com.mx/developers/es/news | B | Наш альтернативный провайдер для МХ |
+| Bizum | https://bizum.es/noticias/ | C | Платежи в Испании |
+| Meta Business Help / Ad Standards | https://transparency.meta.com/policies/ad-standards | A | Правила рекламы, ИИ-маркировка |
+| TikTok newsroom | https://newsroom.tiktok.com | B | Форматы, TikTok Shop МХ |
+
+## 7. Регуляторика и права
+
+| Источник | URL | Приоритет | Зачем |
+|---|---|---|---|
+| Трекеры ИИ-сделок и судов | https://www.chartlex.com/blog/business/ai-music-licensing-deals-tracker-2026 | B | Риски Suno |
+| EU AI Act / AESIA | https://digital-strategy.ec.europa.eu | C | Требования маркировки ИИ-контента в ES |
+| PROFECO | https://www.gob.mx/profeco | C | Защита потребителей МХ (возвраты, реклама) |
