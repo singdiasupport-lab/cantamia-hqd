@@ -4,7 +4,7 @@
 # Обновлять checked_at при каждой перепроверке; старые значения переносить в history.
 
 meta:
-  updated_at: 2026-12-07
+  updated_at: 2026-12-14
   our_reference:
     id: cantamia
     price_entry: {mx: "149 MXN (~$8.3)", es: "4 EUR (~$4.3)"}
@@ -405,11 +405,13 @@ competitors:
 
 # ---------- Заменители (сделай сам) ----------
 - id: google_gemini_lyria
-  name: Google Gemini + Lyria 3
-  url: https://blog.google/innovation-and-ai/products/gemini-app/lyria-3/
+  name: Google Gemini + Lyria 3.5
+  url: https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini/
   segment: substitute_free
-  checked_at: 2026-12-07
-  type: "генерация музыки в приложении Gemini (с 18.02.2026); Lyria 3 Pro — треки до 3 мин (25.03.2026)"
+  checked_at: 2026-12-14
+  type: "генерация музыки в приложении Gemini и в Gemini API; Lyria 3.5 для всех пользователей, web и мобильные, шаблоны, выбор длины трека; в API модели lyria-3.5, lyria-3.5-pro-preview, lyria-3.5-clip-preview"
+  history: ["2026-12-07: Lyria 3 в Gemini с 18.02.2026; Lyria 3 Pro — треки до 3 мин (25.03.2026); url blog.google/.../lyria-3/"]
+  how_to_check: "цена Lyria 3.5 в Gemini API и лимиты бесплатного Gemini: ai.google.dev/gemini-api/docs/models/lyria-3.5"
   markets: "глобально, вкл. МХ и ES"
   price_entry: "бесплатно / в подписке Gemini"
   occasions: "10.05.2026 Doodle на Día de la Madre в МХ и ЛатАм вёл прямо в Gemini делать песню маме"
@@ -420,7 +422,7 @@ competitors:
   name: Suno напрямую
   url: https://suno.com/
   segment: substitute_diy
-  checked_at: 2026-12-07
+  checked_at: 2026-12-14  # по поиску: новых условий, моделей и исков с 07.12 не найдено
   type: "DIY-генератор; v6 с 09.09.2026; 02.12.2026 — ремиксы 40+ рождественских классик с переписыванием текста"
   price_entry: "Basic бесплатно (некоммерческое), Pro/Premier платно; лимит скачиваний с 03.09.2026"
   momentum: "рост + суды (UMG и Sony 18.09.2026, GEMA выиграла в Мюнхене 31.07.2026, наследники Элвиса и Eminem 06.11.2026)"
