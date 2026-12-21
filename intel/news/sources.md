@@ -15,6 +15,10 @@
 
 **Поисковые запросы (каждую неделю):** `canción personalizada IA`, `canción personalizada regalo México`, `canción personalizada para mamá`, `regalo canción personalizada España`, `canción personalizada desde Estados Unidos`, `custom song gift AI`, `música personalizada IA` (BR), + текущий повод (`canción para Reyes`, `canción San Valentín`).
 
+> Приём (2026-12-21): пока сеть сессии закрыта для сайтов, свежие новости MBW и DMN находятся через WebSearch с `allowed_domains` (musicbusinessworldwide.com, digitalmusicnews.com, elevenlabs.io). Без фильтра выдача отдаёт материалы полугодовой давности.
+
+> Предупреждение (2026-12-14): агрегаторы вроде themusic.tech, blog.mean.ceo и Medium-обзоров «AI music news» выдают выдуманные или неверно датированные события (например, «YouTube перестал платить за ИИ-музыку 04.12», «TIDAL удаляет песни Suno 10.12», «Udio переносит запуск на 2027», «ElevenLabs Impact Album 11.12» — ни одно не подтвердилось). В журнал только с первоисточником.
+
 ## 2. ИИ-музыка и музыкальная индустрия
 
 | Источник | URL | Приоритет | Зачем |
@@ -26,6 +30,7 @@
 | Music Ally | https://musically.com | B | Аналитика стартапов музыки |
 | Google blog (Lyria, Gemini) | https://blog.google | A | Заменитель №1 и возможный поставщик |
 | ElevenLabs blog | https://elevenlabs.io/blog | B | Запасной генератор музыки и голоса |
+| ElevenLabs docs changelog | https://elevenlabs.io/docs/changelog.rss | A | Сроки удаления моделей (music_v1 → 31.01.2027) |
 | Udio blog | https://www.udio.com/blog | B | Лицензированная альтернатива |
 | Billboard (tech/business) | https://www.billboard.com/c/pro/ | B | Правила чартов, ИИ-лейблы |
 
@@ -35,6 +40,8 @@
 |---|---|---|---|
 | TechCrunch AI | https://techcrunch.com/category/artificial-intelligence/ | B | Новые модели, запуски, инвестиции в нишу |
 | The Verge AI | https://www.theverge.com/ai-artificial-intelligence | B | Потребительские ИИ-фичи (заменители) |
+| Gemini API docs (Lyria) | https://ai.google.dev/gemini-api/docs/models/lyria-3.5 | B | Модели, цены и лимиты Lyria как запасного генератора |
+| Каталоги запусков | https://whatlaunched.today, https://www.promoteproject.com | C | Ранний поиск новых клонов «ИИ-песня в подарок» |
 | Hugging Face (audio) | https://huggingface.co/models?pipeline_tag=text-to-audio | C | Открытые модели музыки и голоса |
 | Higgsfield / генераторы видео | — | C | Креативы и UGC-аватары дешевле |
 
