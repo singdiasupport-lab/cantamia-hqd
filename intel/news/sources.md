@@ -24,7 +24,7 @@
 | Источник | URL | Приоритет | Зачем |
 |---|---|---|---|
 | Suno blog | https://suno.com/blog | A | Наш поставщик: модели, лимиты, условия |
-| Kie.ai (API-шлюз) | https://kie.ai | A | Цены и доступность моделей, через которые генерируем |
+| Kie.ai (API-шлюз) | https://kie.ai | C | Сторонний шлюз к Suno и другим моделям. Мы через него НЕ работаем (поправка Максима 2026-12-22: работаем с Suno напрямую); смотреть только как рынок цен |
 | Music Business Worldwide | https://www.musicbusinessworldwide.com | A | Сделки лейблов, суды, ИИ |
 | Digital Music News | https://www.digitalmusicnews.com | A | Быстрые новости ИИ-музыки |
 | Music Ally | https://musically.com | B | Аналитика стартапов музыки |

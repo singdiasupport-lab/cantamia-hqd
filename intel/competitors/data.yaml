@@ -12,7 +12,7 @@ meta:
     preview_before_pay: "да: до 2 вариантов как demo preview до unlock (singdia-pro docs/domains/songs, F-040)"
     deliverables: "MP3 + экспорт видео 9:16"
     payments: {mx: "Stripe: карта, OXXO (риск: Stripe на ОАЭ), адаптер Mercado Pago есть в коде", es: "Stripe: карта, Bizum"}
-    tech: "Suno V6 через Kie"
+    tech: "Suno V6 (напрямую; «через Kie» было ошибкой, поправка 2026-12-22)"
 
 competitors:
 
