@@ -15,17 +15,27 @@
 
 **Поисковые запросы (каждую неделю):** `canción personalizada IA`, `canción personalizada regalo México`, `canción personalizada para mamá`, `regalo canción personalizada España`, `canción personalizada desde Estados Unidos`, `custom song gift AI`, `música personalizada IA` (BR), + текущий повод (`canción para Reyes`, `canción San Valentín`).
 
+> Приём (2026-12-21): пока сеть сессии закрыта для сайтов, свежие новости MBW и DMN находятся через WebSearch с `allowed_domains` (musicbusinessworldwide.com, digitalmusicnews.com, elevenlabs.io). Без фильтра выдача отдаёт материалы полугодовой давности.
+
+> Приём (2026-12-28): Similarweb и www.trustpilot.com открываются через WebFetch (curl получает отказ). Для отзывов добавлять `?languages=all`, для испанских `?languages=es`. Similarweb даёт процент без знака: сверять с прошлым месяцем в `data.yaml`. Новых игроков лучше искать поиском по домену trustpilot.com, обычная выдача их не показывает.
+
+> Предупреждение (2026-12-14): агрегаторы вроде themusic.tech, blog.mean.ceo и Medium-обзоров «AI music news» выдают выдуманные или неверно датированные события (например, «YouTube перестал платить за ИИ-музыку 04.12», «TIDAL удаляет песни Suno 10.12», «Udio переносит запуск на 2027», «ElevenLabs Impact Album 11.12» — ни одно не подтвердилось). В журнал только с первоисточником.
+
 ## 2. ИИ-музыка и музыкальная индустрия
 
 | Источник | URL | Приоритет | Зачем |
 |---|---|---|---|
 | Suno blog | https://suno.com/blog | A | Наш поставщик: модели, лимиты, условия |
-| Kie.ai (API-шлюз) | https://kie.ai | A | Цены и доступность моделей, через которые генерируем |
+| Suno release notes | https://suno.com/release-notes | A | Точнее блога: все изменения по датам. Смотреть первым делом (в дайджесте 2026-12-21 из-за пропуска не заметили v6.1) |
+| RSS MBW и DMN | https://www.musicbusinessworldwide.com/feed/, https://www.digitalmusicnews.com/feed/ | A | Полный список статей с датами, открывается через curl; надёжнее поиска |
+| Цены Gemini API | https://ai.google.dev/gemini-api/docs/pricing | B | Цена Lyria за песню |
+| Kie.ai (API-шлюз) | https://kie.ai | C | Сторонний шлюз к Suno и другим моделям. Мы через него НЕ работаем (поправка Максима 2026-12-22: работаем с Suno напрямую); смотреть только как рынок цен |
 | Music Business Worldwide | https://www.musicbusinessworldwide.com | A | Сделки лейблов, суды, ИИ |
 | Digital Music News | https://www.digitalmusicnews.com | A | Быстрые новости ИИ-музыки |
 | Music Ally | https://musically.com | B | Аналитика стартапов музыки |
 | Google blog (Lyria, Gemini) | https://blog.google | A | Заменитель №1 и возможный поставщик |
 | ElevenLabs blog | https://elevenlabs.io/blog | B | Запасной генератор музыки и голоса |
+| ElevenLabs docs changelog | https://elevenlabs.io/docs/changelog.rss | A | Сроки удаления моделей (music_v1 → 31.01.2027) |
 | Udio blog | https://www.udio.com/blog | B | Лицензированная альтернатива |
 | Billboard (tech/business) | https://www.billboard.com/c/pro/ | B | Правила чартов, ИИ-лейблы |
 
@@ -35,6 +45,8 @@
 |---|---|---|---|
 | TechCrunch AI | https://techcrunch.com/category/artificial-intelligence/ | B | Новые модели, запуски, инвестиции в нишу |
 | The Verge AI | https://www.theverge.com/ai-artificial-intelligence | B | Потребительские ИИ-фичи (заменители) |
+| Gemini API docs (Lyria) | https://ai.google.dev/gemini-api/docs/models/lyria-3.5 | B | Модели, цены и лимиты Lyria как запасного генератора |
+| Каталоги запусков | https://whatlaunched.today, https://www.promoteproject.com | C | Ранний поиск новых клонов «ИИ-песня в подарок» |
 | Hugging Face (audio) | https://huggingface.co/models?pipeline_tag=text-to-audio | C | Открытые модели музыки и голоса |
 | Higgsfield / генераторы видео | — | C | Креативы и UGC-аватары дешевле |
 
