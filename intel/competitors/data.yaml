@@ -4,7 +4,7 @@
 # Обновлять checked_at при каждой перепроверке; старые значения переносить в history.
 
 meta:
-  updated_at: 2026-12-14
+  updated_at: 2026-12-28
   our_reference:
     id: cantamia
     price_entry: {mx: "149 MXN (~$8.3)", es: "4 EUR (~$4.3)"}
@@ -21,42 +21,43 @@ competitors:
   name: Cancionita
   url: https://cancionita.com/cancion-personalizada-desde-estados-unidos/
   segment: mx_diaspora_hybrid
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "гибрид: музыка ИИ («generación musical asistida»), текст пишет команда, человек выбирает лучшую версию"
   markets: "US-латинос → семья в Мексике; Мексика"
   price_entry: "29 USD / 500 MXN (~$28)"
   packs_upsells: "Express 39 USD / 700 MXN (до 2 ч); Negocio 89 USD / 1500 MXN (коммерция, 2 правки)"
   delivery: "2–6 ч, окно 7:00–22:00 по CDMX"
   preview_before_pay: false
-  revisions_guarantee: "100% возврат при срыве срока; их ошибки правят бесплатно; иные правки = новая песня"
+  revisions_guarantee: "возвратов нет; при срыве срока вторая песня бесплатно; 1 бесплатная правка до 20% песни, их ошибки правят бесплатно"
   versions: 2
   genres: "banda, norteño, mariachi, balada, pop"
-  occasions: "Navidad, Día de las Madres, cumpleaños, aniversario, mascotas, negocios"
+  occasions: "Navidad, Año Nuevo, Reyes, San Valentín 2027 (отдельная страница), Día de las Madres, cumpleaños, aniversario, mascotas, XV años, negocios"
   deliverables: "страница прослушивания + MP3, пересылка ссылки в WhatsApp, гайд-шаблон"
   funnel: "форма → оплата → история (имя «как дома», 2–3 воспоминания) → email"
   payments: "PayPal (US); Mercado Pago: карта, OXXO, SPEI, Mercado Crédito (MX)"
   order_channel: "сайт + поддержка WhatsApp 7–22"
-  social_proof: "«почти 2 000 песен», ссылка на Trustpilot"
+  social_proof: "«cerca de 2,000 canciones», Trustpilot 4.4, 11 отзывов"
   traffic_channels: null
   ads: null
   positioning: "Песня для семьи в Мексике, заказанная из США"
   tech: null
   momentum: null
   how_to_check: "Meta Ad Library по 'Cancionita' (US и MX); Trustpilot"
+  history: ["2026-12-07: гарантия «100% возврат при срыве срока»; «почти 2 000 песен»; без Reyes и San Valentín в списке поводов"]
 
 - id: regalosquecantan
   top_player: true
-  traffic: "Similarweb: ~41.2K визитов в окт. 2026, +81% м/м, Direct 31%"
+  traffic: "Similarweb, ноябрь 2026: 17.9K визитов, −57% м/м, Direct 48%"
   name: RegalosQueCantan
   url: https://www.regalosquecantan.com/
   segment: mx_diaspora_ai
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "ИИ мгновенно (по описанию «generada», про ИИ прямо не пишут)"
   markets: "латиноамериканское сообщество, цены в USD (US-латинос)"
   price_entry: "от 29.99 USD"
-  packs_upsells: "к Día de Muertos — фото в рамке с QR, проигрывающим песню"
+  packs_upsells: "две версии 39.99 USD (одна 29.99); к Día de Muertos — фото в рамке с QR"
   delivery: "2–4 мин, весь процесс < 5 мин"
-  preview_before_pay: null
+  preview_before_pay: "да, фрагмент обеих версий до оплаты"
   revisions_guarantee: null
   versions: 2
   genres: "20+: corridos tumbados, cumbia (варианты), banda sinaloense, norteño, mariachi, bachata, reggaeton, salsa, bolero, ranchera, vallenato, merengue, huapango, son jarocho"
@@ -66,12 +67,13 @@ competitors:
   payments: null
   order_channel: "сайт (PWA)"
   social_proof: "«miles de familias latinas», без цифр"
-  traffic_channels: "есть посадочные под поводы (/canciones/mariachi-dia-de-las-madres)"
+  traffic_channels: "посадочные под поводы: Día de Reyes, San Valentín, Madres, Padre, жанр × повод"
   ads: null
   positioning: "Canciones personalizadas para la Comunidad Latina"
   tech: null
   momentum: null
   how_to_check: "пройти воронку до чекаута; Meta Ad Library"
+  history: ["2026-12-07: ~41.2K визитов в окт. 2026, «+81% м/м» (знак ненадёжен), Direct 31%; preview_before_pay неизвестно"]
 
 - id: regalaunacancion_ai
   name: Regala una Canción
@@ -104,14 +106,14 @@ competitors:
   name: cancionpersonalizada.mx
   url: https://cancionpersonalizada.mx/
   segment: mx_instant_ai
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "ИИ мгновенно (≈10 мин), про ИИ не пишут"
   markets: "Мексика, MXN"
   price_entry: "199 MXN (~$11)"
   packs_upsells: "вторая интерпретация той же истории — отдельный unlock (цена не указана)"
   delivery: "~10 мин, ссылка по email"
   preview_before_pay: false
-  revisions_guarantee: "ручные правки не входят"
+  revisions_guarantee: "переделают бесплатно по вашим указаниям; если снова не понравится — возврат денег"
   versions: 1
   genres: "жанр, тон и голос на выбор"
   occasions: "несколько поводов с примерами"
@@ -126,6 +128,7 @@ competitors:
   tech: null
   momentum: "гипотеза: шаблонный клон польского сервиса, запущенный на много стран"
   how_to_check: "найти польский оригинал; Meta Ad Library"
+  history: ["2026-12-07: «ручные правки не входят»"]
 
 - id: trova_ia
   name: Trova-IA
@@ -158,7 +161,7 @@ competitors:
   name: LiraVoz
   url: https://liravoz.com/es/cancion-personalizada-con-ia/
   segment: latam_instant_ai
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "ИИ мгновенно, открыто"
   markets: "ЛатАм, вероятно Перу (Yape, Plin, huayno, vals criollo); интерфейс es/en/pt"
   price_entry: "5.90 USD (зачёркнутая 15 USD, −61%)"
@@ -186,7 +189,7 @@ competitors:
   name: Cancionparati
   url: https://nl.trustpilot.com/review/cancionparati.es
   segment: latam_ai_service
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "вероятно ИИ (отзыв: «sabiendo que es una IA»), с правками по запросу"
   markets: "контакт US, клиенты MX, GT, CO, CL, AR, CR, DO, NI"
   price_entry: null
@@ -201,20 +204,22 @@ competitors:
   funnel: null
   payments: "отзыв: проблемы с оплатой решали через WhatsApp"
   order_channel: "сайт + WhatsApp"
-  social_proof: "Trustpilot 4.9, 160 отзывов, все за 17.10–02.12.2026, без приглашений"
+  social_proof: "Trustpilot 4.9, 168 отзывов (профиль на домене cancionparati.mx), без приглашений"
   traffic_channels: null
   ads: null
   positioning: null
   tech: null
-  momentum: "САМЫЙ БЫСТРЫЙ РОСТ из найденных: 160 отзывов за ~7 недель по всей ЛатАм"
-  how_to_check: "открыть cancionparati.es в браузере (цены, воронка); Meta Ad Library — приоритет №1"
+  momentum: "трафик вырос в 5 раз за ноябрь, но отзывы замедлились: +8 за 3 недели"
+  how_to_check: "открыть cancionparati.mx (цены, воронка; домен закрыт в сети сессии); Meta Ad Library — приоритет №1"
+  traffic: "Similarweb, ноябрь 2026: cancionparati.mx ~17K визитов, +405% м/м, Мексика"
+  history: ["2026-12-07: 160 отзывов, все за 17.10–02.12.2026; домен cancionparati.es; «самый быстрый рост из найденных»"]
 
 # ---------- Мексика: люди / студии ----------
 - id: recuerdomusical
   name: Recuerdo Musical
   url: https://recuerdomusical.com/
   segment: mx_human_budget
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "команда «compone, produce y graba» (про ИИ ни слова; цена говорит о ИИ-конвейере — гипотеза)"
   markets: "Мексика"
   price_entry: "99 MXN (~$5.5), 5–7 дней"
@@ -241,7 +246,7 @@ competitors:
   name: Poncho Custom Music
   url: https://ponchorecords.com.mx/
   segment: mx_human_budget
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "студия, «producción profesional» (ИИ не упомянут)"
   markets: "Мексика"
   price_entry: "200 MXN (~$11)"
@@ -281,11 +286,11 @@ competitors:
   name: Musikeando
   url: https://musikeando.es/
   segment: es_instant_ai
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "ИИ, открыто (ИИ пишет текст, мелодию и продакшн)"
   markets: "Испания, Бразилия (R$19,90), международный ($4.25)"
   price_entry: "3.95 EUR"
-  packs_upsells: "2 песни 7.00 EUR, 3 песни 9.50 EUR (по 2 версии), «precios de primera compra»; Premium без цены; корпоративные заказы"
+  packs_upsells: "2 песни 7.00 EUR, 3 песни 9.50 EUR (по 2 версии), «50% de descuento, primera compra»; песни гостям с QR-карточкой: 5 гостей 29.50 EUR, 50 гостей 219.49 EUR; платные extras: письмо-подарок, QR"
   delivery: "15–30 мин (FAQ)"
   preview_before_pay: "две версии на выбор + «vista previa gratis»"
   revisions_guarantee: null
@@ -301,8 +306,9 @@ competitors:
   ads: null
   positioning: "Regalo original y emocional por menos de 4 €"
   tech: null
-  momentum: "активно пишет сезонные статьи, но трафика почти нет: Similarweb ~146 визитов в окт. 2026 (ES 69%, MX 31%)"
+  momentum: "трафика почти нет: Similarweb, ноябрь 2026: ~307 визитов (+110%)"
   how_to_check: "Meta Ad Library ES; цена Premium в чекауте"
+  history: ["2026-12-07: 2 песни 7.00 EUR, 3 песни 9.50 EUR, Premium без цены, корпоративные заказы; ~146 визитов в окт. 2026"]
 
 - id: soundgift
   name: SoundGift
@@ -335,25 +341,26 @@ competitors:
   name: Canciona
   url: https://ca.trustpilot.com/review/canciona.com
   segment: es_human_premium
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "люди, «100% personalizadas», Мадрид"
   markets: "Испания"
   price_entry: "высокая по отзывам («not cheap»), точно null"
   revisions_guarantee: "правки (темп и т.п.)"
-  social_proof: "Trustpilot 4.9, 1 579 отзывов; за последние 12 мес всего 13"
+  social_proof: "Trustpilot 4.9, 1 579 отзывов; за последние 12 мес 9"
   traffic_channels: "bodas.net (свадебный каталог)"
   positioning: "La canción de vuestra historia"
   momentum: "ЗАТУХАЕТ: пик отзывов 2021–2023, сейчас ~1 в месяц"
   how_to_check: "сайт canciona.com — цены"
+  history: ["2026-12-07: 13 отзывов за 12 мес"]
 
 # ---------- Глобальные ----------
 - id: songfinch
-  top_player: true
-  traffic: "Similarweb: ~70.3K в окт. 2026, −30% м/м, US 32%, Organic 44%"
+  top_player: false  # вышел из топ-6 2026-12-28
+  traffic: "Similarweb, ноябрь 2026: 53.5K визитов, −24% м/м, US 45%, Organic 47%"
   name: Songfinch
   url: https://songfinch.com/
   segment: global_human_leader
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "живые артисты + Songfinch Instant (склейка заранее записанных фрагментов, ИИ не упомянут)"
   markets: "US, весь мир, USD"
   price_entry: "Instant 29.99 USD; заказ у артиста — цену ставит артист"
@@ -362,24 +369,25 @@ competitors:
   preview_before_pay: "Instant: слушай сколько угодно вариантов"
   revisions_guarantee: "черновик текста до записи (кроме срочных)"
   payments: "карты, PayPal, Cash App, Apple/Google Pay, Klarna (4 платежа), Afterpay, Affirm"
-  social_proof: "375 000+ песен, Trustpilot ~23 600 отзывов"
+  social_proof: "375 000+ песен, Trustpilot 4.5, 23 604 отзыва, но только 3 за последние 12 мес"
   traffic_channels: "реферальные кредиты, email-акции, PR (The Weeknd, Rolling Stone)"
   positioning: "#1 custom song platform"
   momentum: "привлекали ~$17M (EDM.com); ушли в мгновенный формат — признак давления ИИ"
   how_to_check: "Meta Ad Library US"
+  history: ["2026-12-07: ~70.3K визитов в окт. 2026, −30% м/м; ~23 600 отзывов"]
 
 - id: hosanna_song
   name: Hosanna Song
   url: https://www.hosannasong.com/
   segment: global_ai_premium
   top_player: true
-  checked_at: 2026-12-07
-  traffic: "Similarweb: 237K за 3 мес, +81% м/м, BR 74%, Display 50% (окт. 2026)"
-  social_proof: "over 80,000 songs delivered, видео-реакции"
-  history: ["2026-12-07: в блоге цены 49/69/99 USD; на главной 39 / 49 (Double the Gift) / 89 USD (Spotify)"]
+  checked_at: 2026-12-28
+  traffic: "Similarweb, ноябрь 2026: 323.7K визитов, около +49% м/м (знак — оценка), BR 69%, Display 32%, затем Direct и Paid Social"
+  social_proof: "over 80,000 songs delivered, видео-реакции; Trustpilot 4.0, 6 отзывов"
+  history: ["2026-12-07: 237K («за 3 мес», вероятно за месяц), «+81%», BR 74%, Display 50%; превью 50 с; 49 USD «Double the Gift»", "2026-12-07: в блоге цены 49/69/99 USD; на главной 39 / 49 (Double the Gift) / 89 USD (Spotify)"]
   price_entry: "39 USD (тиры 39 / 49 / 89)"
-  packs_upsells: "две версии + PDF текста + страница-подарок; публикация на стримингах (99)"
-  preview_before_pay: "бесплатные 50 с своей песни, текст правится до оплаты"
+  packs_upsells: "49 USD: PDF текста, страница-подарок и ваучер на вторую песню другому человеку; 89 USD: плюс обложка, минус, безлимитные правки, публикация на Spotify"
+  preview_before_pay: "бесплатная 1 минута своей песни до оплаты"
   revisions_guarantee: "7 дней: переписать или вернуть деньги"
   positioning: "премиум + публикация на Spotify"
   how_to_check: null
@@ -405,15 +413,15 @@ competitors:
 
 # ---------- Заменители (сделай сам) ----------
 - id: google_gemini_lyria
-  name: Google Gemini + Lyria 3.5
-  url: https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini/
+  name: "Google Gemini + Lyria 4"
+  url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
   segment: substitute_free
-  checked_at: 2026-12-14
-  type: "генерация музыки в приложении Gemini и в Gemini API; Lyria 3.5 для всех пользователей, web и мобильные, шаблоны, выбор длины трека; в API модели lyria-3.5, lyria-3.5-pro-preview, lyria-3.5-clip-preview"
-  history: ["2026-12-07: Lyria 3 в Gemini с 18.02.2026; Lyria 3 Pro — треки до 3 мин (25.03.2026); url blog.google/.../lyria-3/"]
-  how_to_check: "цена Lyria 3.5 в Gemini API и лимиты бесплатного Gemini: ai.google.dev/gemini-api/docs/models/lyria-3.5"
+  checked_at: 2026-12-28
+  type: "Lyria 4 с 15.12.2026: 45 с – 5 мин, правка кусков и инструментов; Flow Music, Gemini API, AI Studio; в приложении Gemini только AI Ultra, остальным Lyria 3.5"
+  history: ["2026-12-14: Lyria 3.5 в Gemini для всех и в API", "2026-12-07: Lyria 3 в Gemini с 18.02.2026; Lyria 3 Pro — треки до 3 мин (25.03.2026); url blog.google/.../lyria-3/"]
+  how_to_check: "качество испанского вокала и имён в lyria-4"
   markets: "глобально, вкл. МХ и ES"
-  price_entry: "бесплатно / в подписке Gemini"
+  price_entry: "приложение: бесплатно / в подписке Gemini; API lyria-4: 0.10 USD за песню"
   occasions: "10.05.2026 Doodle на Día de la Madre в МХ и ЛатАм вёл прямо в Gemini делать песню маме"
   positioning: "сделай сам за секунды"
   momentum: "ГЛАВНЫЙ РИСК СПРОСА: Google сам продвигает «песню маме» на главной поиска"
@@ -422,10 +430,11 @@ competitors:
   name: Suno напрямую
   url: https://suno.com/
   segment: substitute_diy
-  checked_at: 2026-12-14  # по поиску: новых условий, моделей и исков с 07.12 не найдено
-  type: "DIY-генератор; v6 с 09.09.2026; 02.12.2026 — ремиксы 40+ рождественских классик с переписыванием текста"
+  checked_at: 2026-12-28
+  type: "DIY-генератор; v6 с 09.09.2026, v6.1 и v6.1-wild с 14.12.2026 (платные планы, 10 кредитов за 2 песни); Spin 17.12, Studio 2.1 21.12"
   price_entry: "Basic бесплатно (некоммерческое), Pro/Premier платно; лимит скачиваний с 03.09.2026"
-  momentum: "рост + суды (UMG и Sony 18.09.2026, GEMA выиграла в Мюнхене 31.07.2026, наследники Элвиса и Eminem 06.11.2026)"
+  momentum: "рост + суды (UMG и Sony 18.09.2026, GEMA выиграла в Мюнхене 31.07.2026, наследники Элвиса и Eminem 06.11.2026, Wise Music в декабре 2026: 3 071 произведение, 460+ млн USD)"
+  history: ["2026-12-14: последней моделью считалась v6"]
 
 - id: marketplaces
   name: Etsy / Fiverr / Hotmart / Wallapop
@@ -468,28 +477,77 @@ competitors:
   url: https://www.giftsong.ai/
   segment: global_ai_mid
   top_player: true
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "ИИ, бесплатный 60-с семпл, правки бесплатно"
   markets: "US, UK; языки en, es, de, fr, pt, pt-BR"
   price_entry: "от 34.99 USD"
   packs_upsells: "видео-подарок +23.99, цифровой постер от 8.99, постер в рамке от 69.99, видео-книга от 79 USD"
   preview_before_pay: "да, 60 с, «Only pay when you love it»"
-  social_proof: "Trusted by 30,000+ gift-givers; 9 фото реакций"
-  traffic: "Similarweb: 176.5K за 3 мес, 0% м/м, Paid Search 26%"
+  social_proof: "Trusted by 30,000+ gift-givers; Trustpilot 4.8, 240 отзывов (216 за 12 мес)"
+  traffic: "Similarweb, ноябрь 2026: 169.5K визитов, около −5% м/м (знак — оценка), US 44%, Paid Search 29%"
   payments: "Stripe"
   positioning: "Create a Song They'll Never Forget"
+  how_to_check: "сайт закрыт в сети сессии 2026-12-28, цены не перепроверены"
+  history: ["2026-12-07: 176.5K («за 3 мес», вероятно за месяц), Paid Search 26%"]
 
 - id: songoven
   name: Songoven
   url: https://songoven.com/
   segment: global_ai_budget
   top_player: true
-  checked_at: 2026-12-07
+  checked_at: 2026-12-28
   type: "ИИ, текст за минуты с безлимитной перегенерацией, 2 версии за 1 ч"
   price_entry: "19.90 USD"
   packs_upsells: "доп. версия 4.99 USD"
   preview_before_pay: "«Hear your song before you pay»"
   revisions_guarantee: "100% Money-Back Guarantee"
-  social_proof: "Trustpilot 4.9 (2 807), Google 4.7 (524)"
-  traffic: "Similarweb: 43.3K за 3 мес, +52% м/м, Direct 34%, Paid Social второй"
+  social_proof: "Trustpilot 4.9 (3 122, 951 за 12 мес), Google 4.7 (524)"
+  traffic: "Similarweb, ноябрь 2026: 19.9K визитов, −54% м/м, US 53%, UK 20%, Direct 49%"
   positioning: "Give Them a Song They'll Never Forget"
+  history: ["2026-12-07: 43.3K (это был один месяц, не три), «+52%»; Trustpilot 2 807 по виджету на сайте"]
+
+# ---------- Добавлены 2026-12-28 ----------
+- id: foreversongs
+  name: ForeverSongs
+  url: https://foreversongs.com/
+  segment: global_ai_leader
+  top_player: true
+  checked_at: 2026-12-28
+  type: "мгновенно/до 24 ч; «professionally produced», про ИИ в найденном прямо не пишут"
+  markets: "US 56%, весь мир; испанские версии es-MX, es-CO, es-EC, es-UY; отзывы из МХ, ES, CO, AR, CL"
+  price_entry: "от 29 USD (на части страниц 39); EC 19 USD, IE 29 EUR; MXN не найдено"
+  packs_upsells: "срочная доставка, доп. версии, коммерческая лицензия; по 1★-отзывам доплата ~67 USD за полную версию или апгрейд"
+  delivery: "24 ч, срочно 1 ч"
+  preview_before_pay: "по отзывам слышен фрагмент, полная версия за доплату"
+  revisions_guarantee: "безлимитные переделки, «100% satisfaction»; в 1★-отзывах трудный или частичный возврат"
+  social_proof: "Trustpilot 4.9, 34 547 отзывов, 34 472 за 12 мес; «1M+ songs» (их слова)"
+  traffic: "Similarweb, ноябрь 2026: 22.8M визитов, +322% м/м, Affiliate 30%, затем Paid Social и Mail"
+  momentum: "КРУПНЕЙШИЙ ИГРОК НИШИ, на порядки больше остальных"
+  how_to_check: "пройти воронку es-MX (домен закрыт в сети сессии); Meta Ad Library MX и ES"
+
+- id: singamemory
+  name: SingaMemory
+  url: https://singamemory.com/
+  segment: es_instant_ai
+  checked_at: 2026-12-28
+  type: "опросник → текст, музыка и вокал; 9 языков"
+  markets: "ES, IT, FR, UK"
+  price_entry: "по отзывам ~2 EUR, затем подписка ~45–50 EUR в месяц; официальная цена null"
+  deliverables: "песня, MP3, текст, приватная страница; обложка за доплату"
+  social_proof: "Trustpilot 4.0, 202 отзыва, 22% 1★ (скрытая подписка)"
+  traffic: "Similarweb, ноябрь 2026: 42.5K визитов, +145% м/м, Испания, третий канал Paid Social"
+  momentum: "растёт на платном трафике, но сжигает доверие подпиской"
+  how_to_check: "сайт: цена и условия подписки (домен закрыт в сети сессии)"
+
+- id: notasinfinitas
+  name: Notasinfinitas
+  url: https://www.trustpilot.com/review/notasinfinitas.com
+  segment: es_ai_service
+  checked_at: 2026-12-28
+  type: "песни по истории клиента, есть правки; ИИ или люди — неизвестно"
+  markets: "испаноязычные: ES, US, ЛатАм; компания указана во Франции"
+  price_entry: null
+  preview_before_pay: "фрагмент до оплаты, по отзывам 30 с"
+  social_proof: "Trustpilot 4.4, 174 отзыва (170 за 12 мес), 13% 1★"
+  traffic: "Similarweb, ноябрь 2026: 20.8K визитов, изменение 39.67% (знак не показан), Direct 43%, затем Display"
+  how_to_check: "сайт: цены и воронка (домен закрыт в сети сессии)"

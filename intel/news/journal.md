@@ -2,6 +2,62 @@
 
 Только дописываем, новые записи сверху. Формат и правила — в [`../README.md`](../README.md#формат-записи-журнала-обязательно).
 
+### 2026-12-28 · ForeverSongs: новый лидер рынка, 34 547 отзывов и ~22,8 млн визитов за ноябрь
+- Теги: #конкурент/foreversongs #топ #цены #мх #es
+- Факт: ForeverSongs.com (US) на Trustpilot: 4,9, 34 547 отзывов, из них 34 472 за последние 12 месяцев. Similarweb: ~22,8 млн визитов в ноябре, рост +322% к октябрю; US 56%, главные каналы Affiliate (30%) и Paid Social. Есть испанские страны-версии сайта (es-MX, es-CO, es-EC, es-UY), отзывы на испанском идут каждый день из МХ, ES, CO, AR, CL и US (105 страниц фильтра «español», то есть примерно 2 000; оценка). Цена «от 29 $» (на других страницах 39 $, в Эквадоре 19 $), жанры, срочная доставка за 1 ч, безлимитные переделки. Цену в MXN не нашёл. В 1★-отзывах повторяется одно и то же: сначала играет только кусок песни, потом доплата ~67 $ за полную версию или апгрейд, списания без ясного согласия, трудный возврат.
+- Источник: [Trustpilot](https://www.trustpilot.com/review/foreversongs.com), [Similarweb](https://www.similarweb.com/website/foreversongs.com/), [страница цен](https://foreversongs.com/pricing), [версия es-MX](https://foreversongs.com/es-MX/custom-songs/for-best-friend), проверено 2026-12-28 (сайт сам не открывал, закрыт в сети сессии; цены из выдачи поиска).
+- Что значит для Cantamía: в нише появился игрок на порядки крупнее всех из нашего топ-6, и он уже продаёт в Мексике и Испании на испанском. Это доказывает спрос на песню за 29 $+, но и поднимет цену рекламы на те же аудитории. Его слабое место — непрозрачная доплата: наше «слушаешь до оплаты, цена одна, песня целиком» бьёт точно туда.
+- Что делаем: завёл карточку, предлагаю в топ-6 вместо Songfinch (Claude). Пройти воронку es-MX, снять цену в MXN и апселлы (Claude, нужен домен в сети окружения). В креативы — «Un solo pago, canción completa, sin cargos sorpresa» (Кристофер).
+
+### 2026-12-28 · В Испании есть игроки с трафиком: SingaMemory (~42 тыс. визитов) и Notasinfinitas (~21 тыс.)
+- Теги: #es #новые-игроки #конкурент/singamemory #конкурент/notasinfinitas
+- Факт: SingaMemory: ~42,5 тыс. визитов в ноябре, +145% к октябрю, из видимых стран только Испания, третий канал Paid Social; Trustpilot 4,0, 202 отзыва, 22% из них 1★. Жалобы: песня за ~2 € превращается в подписку ~45–50 € в месяц. Notasinfinitas (в Trustpilot указана Франция): ~20,8 тыс. визитов, Display на втором месте, Trustpilot 4,4, 174 отзыва, почти все за год, 13% 1★; покупатели из ES, US и ЛатАм. У Musikeando за ноябрь ~307 визитов.
+- Источник: [Trustpilot SingaMemory](https://www.trustpilot.com/review/singamemory.com), [Similarweb SingaMemory](https://www.similarweb.com/website/singamemory.com/), [Trustpilot Notasinfinitas](https://www.trustpilot.com/review/notasinfinitas.com), [Similarweb Notasinfinitas](https://www.similarweb.com/website/notasinfinitas.com/), проверено 2026-12-28.
+- Что значит для Cantamía: испанский рынок не пустой, как казалось по Musikeando: платный трафик на песни-подарки там уже покупают. И главный испанский игрок теряет доверие на скрытой подписке.
+- Что делаем: карточки заведены; на es.cantamia.com вынести к цене «Pago único. Sin suscripción» (Claude). Цены обоих снять после открытия доменов (Claude).
+
+### 2026-12-28 · Suno v6.1: чище вокал и произношение, та же цена; прошлый дайджест это пропустил
+- Теги: #ии-музыка #suno #поставщик #поправка
+- Факт: 14.12 Suno выпустил v6.1 и v6.1-wild для платных планов: лечит «глухой звук» и деградацию длинных песен v6, лучше произношение на разных языках, точнее следует длинным промптам и разметке в скобках. Генерация стоит те же 10 кредитов за 2 песни, v6 остаётся доступна. В документации API-шлюза sunoapi.org модели уже есть как `V6_1` и `V6_1_WILD`. Ещё за декабрь: 07.12 правка текста без смены мелодии и вокала (web), 17.12 Spin (правка песни ползунками, только приложения), 21.12 Studio 2.1. Дайджест 2026-12-21 писал «Suno без изменений» — это было неверно.
+- Источник: [Suno release notes](https://suno.com/release-notes), [Music Business Worldwide, 16.12.2026](https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/), [docs.sunoapi.org](https://docs.sunoapi.org/suno-api/generate-music) (из выдачи поиска).
+- Что значит для Cantamía: чёткое имя в испанском вокале — суть нашего продукта, и это бесплатное улучшение. В singdia-es модель задаётся переменной `SUNO_MODEL`, менять код, скорее всего, не нужно.
+- Что делаем: сравнить v6 и v6.1 на 3–4 испанских песнях с именами (mariachi, banda, pop) и, если лучше, переключить `SUNO_MODEL` (Claude, отдельной задачей в продукте).
+
+### 2026-12-28 · Google выпустил Lyria 4: 0,10 $ за песню по API, до 5 минут
+- Теги: #ии-музыка #google #поставщик #заменитель #поправка
+- Факт: 15.12 Google запустил Lyria 4: треки от 45 секунд до 5 минут, правка отдельного куска или инструмента без перегенерации, перевод текста с сохранением мелодии. Доступна в Google Flow Music, Gemini API и AI Studio; в приложении Gemini пока только подписчикам AI Ultra. Цена `lyria-4` в API 0,10 $ за песню, каждая правка — отдельный платный запрос, бесплатного уровня нет. В карточке модели Google сам пишет, что произношение в части языков ещё дорабатывается. Прошлый дайджест писал «Lyria 3.5 без изменений» — неверно.
+- Источник: [Digital Music News, 15.12.2026](https://www.digitalmusicnews.com/2026/12/15/google-flow-music-lyria-4/), [Google blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/), [цены Gemini API](https://ai.google.dev/gemini-api/docs/pricing), [Model card](https://deepmind.google/models/model-cards/lyria-4/) (последние три — из выдачи поиска).
+- Что значит для Cantamía: запасной генератор стал дешёвым и понятным по цене. Бесплатный заменитель пока не усилился: в обычном Gemini Lyria 4 нет.
+- Что делаем: в тест запасных генераторов брать `lyria-4` вместо `lyria-3.5-pro-preview`, рядом ElevenLabs `music_v2_5`; первым проверять испанский вокал и имена (Claude).
+
+### 2026-12-28 · Wise Music требует от Suno до 460+ млн $ за 3 071 произведение
+- Теги: #ии-музыка #регуляторика #suno
+- Факт: издатель Wise Music Group подал иски к Suno и Anthropic. По Suno: 3 071 произведение, 61 пример похожих генераций (в том числе «Tainted Love»), максимум статутных убытков больше 460 млн $ плюс нарушения DMCA; о запрете работы сервиса в статье речи нет.
+- Источник: [Digital Music News, 22.12.2026](https://www.digitalmusicnews.com/2026/12/22/wise-music-suno-lawsuit/).
+- Что значит для Cantamía: ещё один крупный иск к поставщику, теперь от издателя текстов и мелодий. На работу сейчас не влияет, запасной генератор нужен по-прежнему.
+- Что делаем: ничего, наблюдаем.
+
+### 2026-12-28 · Под Reyes и San Valentín конкуренты готовы: страницы живые у двух главных
+- Теги: #сезон #мх #конкурент/regalosquecantan #конкурент/cancionita #поправка
+- Факт: у RegalosQueCantan работает посадочная Día de Reyes (имена детей, rosca, «что просили у Reyes», примеры куплетов в cumbia и pop) с ценой 29,99 $ за одну версию и 39,99 $ за обе, превью обеих до оплаты, и страница San Valentín. Cancionita вынесла на главную счётчик до Año Nuevo и блок Reyes, страница San Valentín 2027 обновлена 24.12 и объясняет, до какого часа заказать. Дайджест 2026-12-21 писал, что конкурентов под эти поводы не видно: в поиске их не видно, но страницы есть. На cantamia.com на главной упоминаний Reyes и San Valentín не нашёл, `/dia-de-reyes` отдаёт 404.
+- Источник: [RegalosQueCantan, Día de Reyes](https://www.regalosquecantan.com/dia-de-reyes), [San Valentín](https://www.regalosquecantan.com/ocasiones/san-valentin), [Cancionita](https://cancionita.com/), [Cancionita San Valentín](https://cancionita.com/canciones-de-san-valentin-personalizadas/), проверено 2026-12-28.
+- Что значит для Cantamía: до Reyes 9 дней, до San Valentín 7 недель. Reyes ещё можно взять главной страницей и роликами, San Valentín — полноценной посадочной.
+- Что делаем: блок «Para Reyes» на главной до 30.12 и посадочная San Valentín до 10.01 (Claude, в треде продукта); ролик под Reyes (Кристофер).
+
+### 2026-12-28 · Ноябрьский трафик: Hosanna растёт, RegalosQueCantan и Songoven просели вдвое, Cancionparati взлетел
+- Теги: #топ #трафик #поправка
+- Факт: Similarweb, ноябрь: Hosanna Song 323,7 тыс. визитов (около +49%), GiftSong.ai 169,5 тыс. (около −5%), Songfinch 53,5 тыс. (−24%), Songoven 19,9 тыс. (−54%), RegalosQueCantan 17,9 тыс. (−57%), cancionparati.mx ~17 тыс. (+405%, Мексика). Similarweb отдаёт процент без знака; знак для Songfinch, Songoven и RegalosQueCantan точно сходится с нашими октябрьскими числами, для Hosanna и GiftSong это оценка.
+- Источник: страницы доменов на [Similarweb](https://www.similarweb.com/website/hosannasong.com/), проверено 2026-12-28 (оценки).
+- Что значит для Cantamía: поправка к записи 2026-12-07. Октябрьские «за 3 месяца» у Songoven оказались числом за один месяц (сходится до сотых), поэтому деление на 3 для Hosanna, GiftSong и Songoven, скорее всего, занижало их втрое, а знаки «+81%» и «+52%» ненадёжны. «RegalosQueCantan растёт» больше не факт. В самой Мексике быстрее всех идёт Cancionparati.
+- Что делаем: таблица топ-6 исправлена (Claude). Cancionparati остаётся приоритетом №1 для разбора воронки.
+
+### 2026-12-28 · Отзывы и условия конкурентов: у кого что изменилось
+- Теги: #цены #отзывы
+- Факт: цены не поменялись у Cancionita, cancionpersonalizada.mx, Recuerdo Musical, Poncho, LiraVoz, Musikeando, Hosanna, Songoven. Отзывы Trustpilot: Cancionparati 168 (было 160, профиль теперь на cancionparati.mx), Canciona 1 579 (без роста), Songfinch 23 604, всего 3 за 12 месяцев, Songoven 3 122 (951 за год), GiftSong.ai 240, Hosanna 6, Cancionita 11. Условия: cancionpersonalizada.mx теперь обещает бесплатную переделку, а потом возврат денег; у Cancionita возвратов нет, одна правка до 20% песни; Hosanna в пакете за 49 $ даёт ваучер на вторую песню другому человеку; Musikeando продаёт «detalles para invitados» — своя песня с QR-карточкой каждому гостю, 5 гостей 29,50 €, 50 гостей 219,49 €.
+- Источник: сайты из [`data.yaml`](../competitors/data.yaml) и страницы Trustpilot, проверено 2026-12-28; [Musikeando, invitados](https://musikeando.es/detalles-para-invitados).
+- Что значит для Cantamía: ценовой войны за праздники не случилось. Самая интересная идея — песни гостям: чек 30–220 € на том же конвейере, под comuniones и bodas весной.
+- Что делаем: идею «песня каждому гостю» вынес в `tasks/decisions.md` (Максим); ваучер на вторую песню — в `for-arthur.md` (Артур).
+
 ### 2026-12-22 · Поправка: генерируем через Suno напрямую, не через Kie
 - Теги: #поставщик #поправка
 - Факт: в записях журнала с 2026-12-07 по 2026-12-21 и в `sources.md` было написано, что мы генерируем «через Kie». Это неверно: Максим поправил 2026-12-22, мы работаем с Suno напрямую.
