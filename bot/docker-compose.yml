@@ -1,0 +1,21 @@
+# Бот Cantamía для командного чата. Отдельный проект, сайт cantamia.com не трогает.
+# Запуск на сервере: cd /opt/cantamia/hq/bot && docker compose up -d --build
+name: cantamia-team-bot
+
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DB_PATH: /data/journal.sqlite3
+    volumes:
+      - journal:/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  journal:
